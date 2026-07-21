@@ -1,5 +1,5 @@
 # Environmental Monitor
-Environmental Monitor is an ESP8266-based project that uses multiple sensors, including AHT20, BMP280, PMS5003, SCD41, and BH1750, to monitor temperature and humidity, PM1.0, PM2.5, PM10, carbon dioxide, and light intensity in real time. The ESP8266 uploads this data to ThingsBoard via the MQTT protocol, so users can check the data on the ThingsBoard dashboard anytime.
+Environmental Monitor is an ESP8266-based project that uses multiple sensors, including AHT20, BMP280, PMS5003, SCD41, and BH1750, to monitor temperature and humidity, air pressure, PM1.0, PM2.5, PM10, carbon dioxide, and light intensity in real time. The ESP8266 uploads this data to ThingsBoard via the MQTT protocol, so users can check the data on the ThingsBoard dashboard anytime.
 <div align="center">
   <img src="assets/project_screenshot_1.png" alt="Project Screenshot 1" width="35%">
 </div>
